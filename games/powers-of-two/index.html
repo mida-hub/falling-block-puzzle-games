@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>Powers of Two</title>
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div class="title-block">
+          <h1 class="title">Powers of Two</h1>
+          <p class="subtitle">同じ数字を合体させて <strong>2048</strong> を目指そう</p>
+        </div>
+        <div class="scores">
+          <div class="score-box">
+            <span class="score-label">SCORE</span>
+            <span id="score" class="score-value">0</span>
+          </div>
+          <div class="score-box">
+            <span class="score-label">BEST</span>
+            <span id="best-score" class="score-value">0</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="controls">
+        <button id="undo-btn" class="btn btn-secondary" type="button" disabled>Undo</button>
+        <button id="new-game-btn" class="btn btn-primary" type="button">New Game</button>
+      </div>
+
+      <div class="board-wrapper">
+        <canvas id="game-canvas" aria-label="Powers of Two ゲーム盤面"></canvas>
+        <div id="overlay" class="overlay hidden" role="dialog" aria-live="polite">
+          <p id="overlay-title" class="overlay-title"></p>
+          <p id="overlay-message" class="overlay-message"></p>
+          <div class="overlay-actions">
+            <button id="continue-btn" class="btn btn-secondary hidden" type="button">Keep Playing</button>
+            <button id="retry-btn" class="btn btn-primary" type="button">Try Again</button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="help">
+        <p>操作: 矢印キー / WASD / スワイプ（<kbd>Z</kbd>: 戻す / <kbd>R</kbd>: リセット）</p>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
